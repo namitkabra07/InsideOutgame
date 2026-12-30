@@ -1,0 +1,5 @@
+:root{color-scheme:dark;--bg:#080716;--ink:#aaa6d6}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px system-ui,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+canvas{width:min(100vw,calc((100vh - 60px)*16/9));max-width:100%;aspect-ratio:16/9;outline:none}
+p{margin:12px;text-align:center}
